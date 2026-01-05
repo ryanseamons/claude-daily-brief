@@ -1,0 +1,24 @@
+{
+  "auto_forward": [
+    {"from_contains": "stripe.com", "to": "receipts@yourcompany.com", "note": "Stripe payment receipts"},
+    {"from_contains": "aws.amazon.com", "subject_contains": "invoice", "to": "receipts@yourcompany.com"},
+    {"from_contains": "anthropic", "subject_contains": "receipt", "to": "receipts@yourcompany.com"},
+    {"from_contains": "openai", "subject_contains": "receipt", "to": "receipts@yourcompany.com"},
+    {"from_contains": "github", "subject_contains": "receipt", "to": "receipts@yourcompany.com"}
+  ],
+  "auto_archive": [
+    {"from_contains": "notifications@github.com", "note": "GitHub notifications - check on GitHub directly"},
+    {"from_contains": "noreply@slack.com", "note": "Slack email notifications"},
+    {"from_contains": "calendar-notification@google.com"}
+  ],
+  "needs_response_signals": [
+    {"subject_contains": "urgent"},
+    {"subject_contains": "action required"},
+    {"subject_contains": "please review"},
+    {"subject_contains": "need your input"}
+  ],
+  "vip_senders": [
+    "boss@company.com",
+    "ceo@company.com"
+  ]
+}
